@@ -5,51 +5,51 @@ html, body {
 
 body {
   display: flex;
-  justify-content: center; /* horizontal */
-  align-items: center;     /* vertical */
-  background: #f8fafc;     /* page background */
+  justify-content: center;
+  align-items: center;
+  background: #121212;   /* dark background */
   font-family: Arial, sans-serif;
-  overflow: hidden; /* stop unwanted scroll */
+  overflow: hidden;
+  color: #f8f9fa;        /* light text globally */
 }
 
 .logo {
-  margin-bottom: 1rem;  /* space between logo and heading */
+  margin-bottom: 1rem;
 }
 
 .logo img {
-  height: 40px;  /* adjust size */
+  height: 40px;
   width: auto;
   display: block;
 }
-
 
 .app-container {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;   /* let card size decide */
-  height: 100%;  /* take full viewport */
-  
+  width: 100%;
+  height: 100%;
 }
 
 .form-card {
   width: 100%;
   max-width: 600px;
-  background: white;
+  background: #1e1e1e;   /* dark card */
   padding: 2rem;
   border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
 }
 
 h1 {
   font-size: 1.5rem;
   margin-bottom: 1rem;
   text-align: center;
+  color: #fff;  /* force white heading */
 }
 
 /* Progress bar */
 .progress-bar {
-  background: #e2e8f0;
+  background: #333;
   border-radius: 8px;
   height: 10px;
   margin-bottom: 0.5rem;
@@ -64,13 +64,13 @@ h1 {
   text-align: center;
   font-size: 0.9rem;
   margin-bottom: 1.5rem;
-  color: #555;
+  color: #bbb;   /* muted text */
 }
 
 .form-step label {
   display: block;
   margin-bottom: 1rem;
-  color: black;
+  color: #f8f9fa;   /* light text */
 }
 .form-step input,
 .form-step textarea,
@@ -78,10 +78,11 @@ h1 {
   width: 100%;
   padding: 0.6rem;
   margin-top: 0.3rem;
-  border: 1px solid black;
+  border: 1px solid #444;
   border-radius: 8px;
   font-size: 1rem;
-  background-color: black;
+  background-color: #2a2a2a;
+  color: #f8f9fa;  /* input text white */
   box-sizing: border-box;
 }
 
@@ -90,54 +91,50 @@ h1 {
   min-height: 80px;
 }
 
-/* Target the label element that has class="checkbox" */
+/* Checkbox */
 .form-step label.checkbox {
-  display: flex !important;    /* flex to align items */
-  align-items: center !important;     /* vertically center checkbox + text */
-  gap: 0.5rem !important;             /* space between box and text */
-  margin: 1rem 0 !important;       /* small vertical spacing */
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  margin: 1rem 0 !important;
   padding: 0 !important;
-  line-height: 1 !important;          /* avoid extra baseline spacing */
+  line-height: 1 !important;
   vertical-align: middle !important;
 }
 
-/* Make sure the checkbox input itself has no extra margins */
 .form-step label.checkbox input[type="checkbox"] {
   width: 18px;
   height: 18px;
-  margin: 0;           /* remove browser default margin */
+  margin: 0;
   padding: 0;
-  flex: 0 0 18px;      /* keep it fixed size inside flex */
+  flex: 0 0 18px;
   cursor: pointer;
-  align-self: center;  /* double-insurance centering */
+  align-self: center;
   accent-color: #ebc600;
 }
 
-/* If the label text is a plain text node, ensure it behaves like inline block */
 .form-step label.checkbox > span,
 .form-step label.checkbox > .cb-text {
   display: inline-block;
   line-height: 1;
   vertical-align: middle;
+  color: #f8f9fa;
 }
-
-
 
 input[type="range"] {
   width: 100%;
-  accent-color: #ebc600; /* simplest modern way */
+  accent-color: #ebc600;
   cursor: pointer;
 }
 
 fieldset {
-  border: 1px solid gray;
+  border: 1px solid #444;
   padding: 0.8rem;
   border-radius: 8px;
   margin-top: 1rem;
 }
-
 legend {
-  color: black; /* or any color you want */
+  color: #f8f9fa;
   padding: 0 0.4rem;
 }
 
@@ -152,7 +149,7 @@ button {
   border: none;
   border-radius: 8px;
   background: #ebc600;
-  color: white;
+  color: #000;     /* black text now for contrast */
   cursor: pointer;
   font-size: 1rem;
 }
@@ -161,7 +158,7 @@ button:hover {
 }
 
 .error {
-  color: red;
+  color: #ff6b6b;
   font-size: 0.8rem;
   display: block;
   margin-top: 0.2rem;
