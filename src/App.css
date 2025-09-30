@@ -1,0 +1,168 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  background: #f8fafc;     /* page background */
+  font-family: Arial, sans-serif;
+  overflow: hidden; /* stop unwanted scroll */
+}
+
+.logo {
+  margin-bottom: 1rem;  /* space between logo and heading */
+}
+
+.logo img {
+  height: 40px;  /* adjust size */
+  width: auto;
+  display: block;
+}
+
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;   /* let card size decide */
+  height: 100%;  /* take full viewport */
+  
+}
+
+.form-card {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Progress bar */
+.progress-bar {
+  background: #e2e8f0;
+  border-radius: 8px;
+  height: 10px;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+}
+.progress {
+  background: #ebc600;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+.step-text {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.form-step label {
+  display: block;
+  margin-bottom: 1rem;
+  color: black;
+}
+.form-step input,
+.form-step textarea,
+.form-step select {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: black;
+  box-sizing: border-box;
+}
+
+.form-step textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Target the label element that has class="checkbox" */
+.form-step label.checkbox {
+  display: flex !important;    /* flex to align items */
+  align-items: center !important;     /* vertically center checkbox + text */
+  gap: 0.5rem !important;             /* space between box and text */
+  margin: 1rem 0 !important;       /* small vertical spacing */
+  padding: 0 !important;
+  line-height: 1 !important;          /* avoid extra baseline spacing */
+  vertical-align: middle !important;
+}
+
+/* Make sure the checkbox input itself has no extra margins */
+.form-step label.checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;           /* remove browser default margin */
+  padding: 0;
+  flex: 0 0 18px;      /* keep it fixed size inside flex */
+  cursor: pointer;
+  align-self: center;  /* double-insurance centering */
+  accent-color: #ebc600;
+}
+
+/* If the label text is a plain text node, ensure it behaves like inline block */
+.form-step label.checkbox > span,
+.form-step label.checkbox > .cb-text {
+  display: inline-block;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #ebc600; /* simplest modern way */
+  cursor: pointer;
+}
+
+fieldset {
+  border: 1px solid gray;
+  padding: 0.8rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+legend {
+  color: black; /* or any color you want */
+  padding: 0 0.4rem;
+}
+
+.button-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #ebc600;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+}
+button:hover {
+  background: gold;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+  display: block;
+  margin-top: 0.2rem;
+}
